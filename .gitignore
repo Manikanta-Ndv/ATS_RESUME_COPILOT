@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Env files - never commit real secrets
+.env
+.env.local
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Data
+backend/data/qdrant/
+backend/data/uploads/
+
+# OS
+.DS_Store
